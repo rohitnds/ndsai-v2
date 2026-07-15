@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/emergents-nds-ai/static/css/main.d9032880.css",
+    "main.js": "/emergents-nds-ai/static/js/main.1a57924e.js",
+    "index.html": "/emergents-nds-ai/index.html",
+    "main.d9032880.css.map": "/emergents-nds-ai/static/css/main.d9032880.css.map",
+    "main.1a57924e.js.map": "/emergents-nds-ai/static/js/main.1a57924e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d9032880.css",
+    "static/js/main.1a57924e.js"
+  ]
+}
